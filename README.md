@@ -36,5 +36,6 @@ The umbrella for my software tools, AI experiments, creative systems, and games.
 - Studio and projects: https://rookweld.com
 - GitHub: https://github.com/Teknekt
 - Open-source reference: https://hub.xerj.org/contributors/Teknekt
+- ChatGPT-profile: https://chatgpt.com/u/nullfeather
 
 > Useful software. Verifiable results. A little imagination.
